@@ -1,0 +1,121 @@
+:root {
+  
+  --second-color: #7d68ff;
+  --gold-color: #c3a687;
+  --white-color: #ffffff;
+  
+}
+
+
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 100%;
+  max-width: 420px; /* iPhone 16 ga mos */
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+}
+.hero__container {
+  padding-top: 20px;
+  overflow: hidden;
+  position: relative;
+}
+.hero__container_bg--1 {
+   position: absolute;
+  width: 692px;
+  height: 377px;
+  opacity: 1;
+  bottom: 0px;
+  left: -161px;
+  z-index: -1;
+}
+
+
+.hero__title {
+  font-weight: bold;
+  font-size: 42.45px;
+  line-height: 1.2;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: var(--second-color);
+}
+
+.hero__subtitle {
+  max-width: 340px;
+  height: 104px;
+  border-radius: 41px;
+  background: var(--gold-color);
+  font-size: 18.87px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  color: var(--white-color);
+  padding: 20px;
+}
+.hero__highlight {
+  font-weight: 700;
+}
+
+.hero__image-wrapper {
+  position: relative;
+  text-align: center;
+}
+
+.hero__image {
+  width: 345px;
+  height: 449px;
+  border: none;
+}
+
+.hero__btn {
+  max-width: 311px;
+  width: 100%;
+  height: 61px;
+  opacity: 1;
+  top: 607px;
+  left: 66px;
+  border-radius: 13.65px;
+  cursor: pointer;
+  background: #db5355;
+  border: none;
+  font-weight: 400;
+  font-size: 27.1px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0.85px -4.26px 3.16px 0px #00000040 inset;
+  margin-top: -100px;
+  margin-bottom: 20px;
+}
+
+.hero__btn:hover {
+  background-color: #b93a2a;
+}
+footer .container{
+  background: var(--gold-color);
+  padding-top: 40px;
+}
+
